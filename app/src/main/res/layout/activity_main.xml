@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/kok"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/arka"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ============ 1) DURUM KARTI ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/kart"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:id="@+id/durumNoktasi"
+                    android:layout_width="14dp"
+                    android:layout_height="14dp"
+                    android:layout_marginEnd="10dp"
+                    android:background="@drawable/nokta" />
+
+                <TextView
+                    android:id="@+id/durumBaslik"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kapalı"
+                    android:textColor="@color/metin"
+                    android:textSize="22sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/durumDetay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/metin"
+                android:textSize="16sp" />
+
+            <TextView
+                android:id="@+id/cihazAdiMetni"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:textColor="@color/ikincil"
+                android:textSize="13sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/baslatDugmesi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:minHeight="64dp"
+                android:text="BAŞLAT"
+                android:textColor="@android:color/white"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/guvende"
+                app:cornerRadius="14dp" />
+        </LinearLayout>
+
+        <!-- ============ 2) DURUM DÜĞMELERİ ============ -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Ne durumdasın?"
+            android:textColor="@color/metin"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/dugmeEnkaz"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="ENKAZ ALTI"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/enkaz"
+                app:cornerRadius="14dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/dugmeYarali"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="YARALI"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/yarali"
+                app:cornerRadius="14dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/dugmeIhtiyac"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:text="İHTİYAÇ"
+                android:textColor="@color/koyu_yazi"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/ihtiyac"
+                app:cornerRadius="14dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/dugmeGuvende"
+                android:layout_width="0dp"
+                android:layout_height="88dp"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="GÜVENDEYİM"
+                android:textColor="@android:color/white"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                app:backgroundTint="@color/guvende"
+                app:cornerRadius="14dp" />
+        </LinearLayout>
+
+        <!-- ============ KİŞİ SAYISI: − / + ============ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/kart"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:text="Kişi sayısı"
+                android:textColor="@color/metin"
+                android:textSize="18sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/eksiDugmesi"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp"
+                android:text="−"
+                android:textColor="@color/metin"
+                android:textSize="28sp"
+                app:backgroundTint="@color/kart2"
+                app:cornerRadius="32dp" />
+
+            <TextView
+                android:id="@+id/kisiMetni"
+                android:layout_width="64dp"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="1"
+                android:textColor="@color/metin"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/artiDugmesi"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp"
+                android:text="+"
+                android:textColor="@color/metin"
+                android:textSize="28sp"
+                app:backgroundTint="@color/kart2"
+                app:cornerRadius="32dp" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/notAlani"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="@drawable/kart"
+            android:hint="Kısa not (isteğe bağlı)"
+            android:importantForAutofill="no"
+            android:inputType="textCapSentences"
+            android:maxLength="60"
+            android:minHeight="56dp"
+            android:padding="14dp"
+            android:textColor="@color/metin"
+            android:textColorHint="@color/ikincil"
+            android:textSize="16sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/gonderDugmesi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:enabled="false"
+            android:minHeight="72dp"
+            android:text="ÖNCE DURUMUNU SEÇ"
+            android:textColor="@android:color/white"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            app:backgroundTint="@color/vurgu"
+            app:cornerRadius="14dp" />
+
+        <!-- ============ 3) MESAJ KARTLARI ============ -->
+        <TextView
+            android:id="@+id/mesajBasligi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="Mesajlar (0)"
+            android:textColor="@color/metin"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/bosMesaj"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Henüz mesaj yok. Gönderdiğin ve başka telefonlardan gelen mesajlar burada, en acil olan en üstte görünür."
+            android:textColor="@color/ikincil"
+            android:textSize="15sp" />
+
+        <LinearLayout
+            android:id="@+id/mesajListesi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <!-- ============ 4) TEKNİK KAYIT (açılır kapanır) ============ -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/teknikDugmesi"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Teknik kayıt ▸"
+            android:textColor="@color/ikincil"
+            android:textSize="15sp" />
+
+        <LinearLayout
+            android:id="@+id/teknikBolum"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/paylasDugmesi"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Ölçümleri paylaş"
+                android:textColor="@color/metin" />
+
+            <TextView
+                android:id="@+id/kayitMetni"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/kart"
+                android:fontFamily="monospace"
+                android:padding="10dp"
+                android:textColor="@color/ikincil"
+                android:textIsSelectable="true"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

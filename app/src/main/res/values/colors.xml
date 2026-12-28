@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Koyu arayüz: OLED ekranlarda pil tasarrufu, karanlıkta göz yormaz -->
+    <color name="arka">#0E0F12</color>
+    <color name="kart">#1B1D22</color>
+    <color name="kart2">#2A2D34</color>
+    <color name="metin">#F2F3F5</color>
+    <color name="ikincil">#A3A8B0</color>
+
+    <!-- Mesaj türleri -->
+    <color name="enkaz">#D32F2F</color>
+    <color name="yarali">#EF6C00</color>
+    <color name="ihtiyac">#F9A825</color>
+    <color name="guvende">#2E7D32</color>
+    <color name="koyu_yazi">#1A1A1A</color>
+
+    <!-- Durum göstergeleri ve düğmeler -->
+    <color name="bagli">#43A047</color>
+    <color name="araniyor">#1E88E5</color>
+    <color name="kapali">#6B7078</color>
+    <color name="vurgu">#1E88E5</color>
+    <color name="durdur">#5A5F68</color>
+</resources>

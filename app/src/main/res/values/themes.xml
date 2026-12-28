@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AfetMesaj" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/arka</item>
+        <item name="colorPrimary">@color/vurgu</item>
+        <item name="android:textColorPrimary">@color/metin</item>
+        <item name="android:textColorSecondary">@color/ikincil</item>
+    </style>
+</resources>

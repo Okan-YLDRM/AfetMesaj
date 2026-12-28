@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Nearby Connections için gereken izinler (Google'ın önerdiği liste) -->
+    <!-- Android 11 ve altı -->
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <!-- Android 12 ve üstü.
+         DİKKAT: "neverForLocation" bayrağı KULLANILMAMALI. Bu bayrak, Android'in bazı
+         Bluetooth yayınlarını süzmesine yol açar ve Nearby'nin telefon bulmasını bozabilir. -->
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" tools:targetApi="s" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" tools:targetApi="s" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" tools:targetApi="s" />
+    <!-- Android 13 ve üstü -->
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" tools:targetApi="tiramisu" />
+    <!-- Android 17 ve üstü (yerel ağ üzerinden aktarım için) -->
+    <uses-permission android:name="android.permission.ACCESS_LOCAL_NETWORK"
+        tools:ignore="UnknownPermission" />
+    <!-- Wi-Fi ve konum (konum, mesaja GPS koordinatı eklemek için de kullanılıyor) -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!-- Kritik mesaj gelince titreşim -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+
+    <!-- Tanılama için Google Play Hizmetleri sürümünü okuyabilmek -->
+    <queries>
+        <package android:name="com.google.android.gms" />
+    </queries>
+
+    <application
+        android:allowBackup="true"
+        android:label="Afet Mesaj"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AfetMesaj">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
