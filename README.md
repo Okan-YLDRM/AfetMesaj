@@ -4,6 +4,13 @@ Deprem sonrasında internet ve baz istasyonu olmadan, mesajları telefondan tele
 TÜBİTAK 2204-A projesi "Deprem Sonrası İnternetsiz Akıllı Telefon Ağlarında Anlamsal Sıkıştırma ve
 Önceliklendirmenin Kritik Mesaj İletimine Etkisi" kapsamında geliştirilmiştir (Kestel BİLSEM, 2026).
 
+## APK indir
+
+**[AfetMesaj-v1.0-debug.apk](https://github.com/Okan-YLDRM/AfetMesaj/raw/main/apk/AfetMesaj-v1.0-debug.apk)** (yaklaşık 16 MB, Android 7.0 ve üzeri)
+
+Telefona yüklerken Android "bilinmeyen kaynaklardan yükleme" izni ister. Bu izin verildikten sonra uygulama kurulur.
+En az iki telefona yükleyip ikisinde de **Başlat**'a basmak gerekir.
+
 ## Ne yapar?
 
 - Kullanıcı dört durumdan birini seçer: **Enkaz altı**, **Yaralı**, **İhtiyaç**, **Güvende**. Kişi sayısını ve isteğe bağlı kısa bir not girer. Konum GPS'ten alınır.
