@@ -2,7 +2,7 @@
 
 Deprem sonrasında internet ve baz istasyonu olmadan, mesajları telefondan telefona taşıyan Android uygulaması.
 TÜBİTAK 2204-A projesi "Deprem Sonrası İnternetsiz Akıllı Telefon Ağlarında Anlamsal Sıkıştırma ve
-Önceliklendirmenin Kritik Mesaj İletimine Etkisi" kapsamında geliştirilmiştir (Kestel BİLSEM, 2026).
+Önceliklendirmenin Kritik Mesaj İletimine Etkisi" kapsamında geliştirilmiştir.
 
 ## APK indir
 
